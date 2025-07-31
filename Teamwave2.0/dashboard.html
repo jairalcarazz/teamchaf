@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard-container">
+    <h1>Hola, <span id="user"></span> 👋</h1>
+    <p>Bienvenido a tu panel de proyectos</p>
+    <a href="projects.html">Ir a proyectos</a>
+  </div>
+
+  <script>
+    const username = localStorage.getItem("username");
+    if (!username) {
+      // Si no hay nombre guardado, volver al login
+      window.location.href = "index.html";
+    } else {
+      document.getElementById("user").textContent = username;
+    }
+  </script>
+</body>
+</html>
